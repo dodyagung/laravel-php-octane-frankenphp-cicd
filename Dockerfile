@@ -1,7 +1,7 @@
 ############################################
 # Base Image
 ############################################
-FROM serversideup/php:8.5-frankenphp AS base 
+FROM serversideup/php:8.6-frankenphp AS base 
 
 ENV TZ=Asia/Jakarta
 ENV PHP_DATE_TIMEZONE=$TZ
